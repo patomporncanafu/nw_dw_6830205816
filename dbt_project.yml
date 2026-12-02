@@ -12,9 +12,11 @@ analysis-paths: ["analyses"]    # SQL วิเคราะห์ที่ไม
 target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 
-models:
-  northwind_dw:
-    staging:
+models:                        
+  northwind_dw:                 # ชื่อโปรเจกต์ (ตรงกับชื่อโฟลเดอร์โปรเจกต์ด้านบน)
+    staging:                    # ใช้กับโมเดลในโฟลเดอร์ models/staging
+    # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
+    # dbt จะสร้างเป็น view (ไม่เก็บข้อมูล) เพราะ materialized: view
       +schema: staging          # ชั้นพักข้อมูล: เปลี่ยนชื่อคอลัมน์ แปลงชนิดข้อมูล
       +materialized: view
     warehouse:
