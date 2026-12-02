@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_key        # รหัสจากระบบต้นทาง : ลูกค้า 1 รายต้องมีแถวเดียวในตารางนี้
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+   
+
+  - name: dim_employee
+    columns:
+      - name: employee_key        
+        data_tests:
+          - unique
+          - not_null
+      - name: employee_id              # รหัสจากระบบต้นทาง : ลูกจ้าง 1 รายต้องมีแถวเดียวในตารางนี้
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_shipper
+    columns:
+      - name: shipper_key
+        data_tests:
+          - unique
+          - not_null
+      - name: shipper_id
+        data_tests:
+          - unique
+          - not_null
+   

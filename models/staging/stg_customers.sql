@@ -12,7 +12,7 @@ select distinct
     home_phone,                    
     mobile_phone,                   
     fax_number,   
-    address                   
+    address,                   
     city,       
     state_province,                     
     zip_postal_code,                     

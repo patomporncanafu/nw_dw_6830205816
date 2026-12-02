@@ -13,3 +13,15 @@ sources:
         description: รายชื่อพนักงาน
       - name: shippers
         description: รายชื่อผู้ส่งสินค้า
+      - name: products
+        description: รายการสินค้า
+      - name: orders
+        description: รายการสั่งซื้อสินค้า
+      - name: order_details
+        description: รายละเอียดรายการสั่งซื้อสินค้า
+      - name: legacy_orders
+        description: รายการสั่งซื้อสินค้าเก่า (Legacy Orders)
+      - name: legacy_order_details
+        description: รายละเอียดรายการสั่งซื้อสินค้าเก่า (Legacy Order Details)
+        
+            
